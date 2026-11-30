@@ -7968,3 +7968,17 @@ body.single-product .product-main .product-gallery{padding-top:16px!important}
 #header.header-wc .searchform input[type=search]::placeholder,
 #header.header-wc #masthead .searchform input[type=search]::placeholder,
 #header.header-wc .wc-msearch .searchform input[type=search]::placeholder{color:#a8a8a8!important;-webkit-text-fill-color:#a8a8a8!important;opacity:.7!important}
+
+/* Thanh menu điện thoại: 3 mục nằm vừa một hàng */
+@media (max-width:849px){
+  #header.header-wc .wc-mobile-bar .header-bottom-nav{flex-wrap:nowrap!important;width:100%}
+  #header.header-wc .wc-mobile-bar .header-bottom-nav>li{flex:0 0 auto;white-space:nowrap}
+  #header.header-wc .wc-mobile-bar>.container{padding:0 10px}
+  #header.header-wc .wc-mobile-bar .wc-mlink{margin:0 0 0 10px}
+  #header.header-wc .wc-mobile-bar .wc-mlink>a{font-size:11.5px;letter-spacing:0}
+  #header.header-wc .wc-mobile-bar .wc-mlink>a:after{margin-left:3px}
+}
+@media (max-width:359px){
+  #header.header-wc .wc-mobile-bar .wc-mlink{margin-left:6px}
+  #header.header-wc .wc-mobile-bar .wc-mlink>a{font-size:10.5px}
+}
