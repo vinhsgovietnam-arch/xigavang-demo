@@ -163,8 +163,8 @@ document.write(`
 		  <i class="icon-menu"></i>
 		  		</a>
 	 </div> </li>
-							<li class="menu-item wc-lang"><a href="#" class="nav-top-link"><svg class="wpml-ls-flag" width="16" height="11" viewBox="0 0 60 40" aria-hidden="true"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" stroke="#c8102e" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="8"/></svg><span>English</span></a></li>
-							<li class="menu-item wc-lang"><a href="#" class="nav-top-link"><svg class="wpml-ls-flag" width="16" height="11" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#da251d"/><polygon points="15,4 16.76,9.42 22.46,9.42 17.85,12.77 19.61,18.19 15,14.84 10.39,18.19 12.15,12.77 7.54,9.42 13.24,9.42" fill="#ff0"/></svg><span>Tiếng Việt</span></a></li>
+							<li class="menu-item wc-mlink"><a href="danh-muc-xi-ga-cu-ba.html" class="nav-top-link">Xì gà Cuba</a></li>
+							<li class="menu-item wc-mlink"><a href="danh-muc-xi-ga-viet-nam.html" class="nav-top-link">Xì gà Việt Nam</a></li>
 						</ul>
 					</div>
 				</div>

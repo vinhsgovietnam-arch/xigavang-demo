@@ -7928,3 +7928,11 @@ body.single-product .product-main .product-gallery{padding-top:16px!important}
 /* ===== Logo đầu chân trang (giống logo header), căn giữa ===== */
 #footer.footer-wc .wcf-company .wcf-logo{display:flex;justify-content:center;margin:0 0 16px}
 #footer.footer-wc .wcf-company .wcf-logo img{display:block;width:150px;height:auto;max-width:60%}
+
+
+/* ===== Điện thoại: thanh menu — thay 2 nút ngôn ngữ bằng Xì gà Cuba / Xì gà Việt Nam ===== */
+@media (max-width:849px){
+  #header.header-wc .wc-mobile-bar .header-bottom-nav{justify-content:flex-start}
+  #header.header-wc .wc-mobile-bar .wc-mlink{margin:0 0 0 16px}
+  #header.header-wc .wc-mobile-bar .wc-mlink>a{display:inline-flex;align-items:center;padding:0;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0;color:#c59949;white-space:nowrap}
+}
