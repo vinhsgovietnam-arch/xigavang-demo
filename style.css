@@ -8003,3 +8003,8 @@ body.single-product .product-main .product-gallery{padding-top:16px!important}
 @media (max-width:340px){
   #header.header-wc .wc-mobile-bar .wc-mlink + .wc-mlink{margin-left:8px}
 }
+
+
+/* Tab Đánh giá + Video hiện cả trên máy tính; ẩn khối rỗng đẩy breadcrumb xuống */
+@media (min-width:850px){body.single-product .wc-tabnav .wc-tab-rv,body.single-product .wc-tabnav .wc-tab-vd{display:block!important}}
+body.single-product .page-title-inner>.flex-col.medium-text-center:not(.flex-grow){display:none!important}
