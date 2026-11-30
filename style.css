@@ -8015,3 +8015,10 @@ body.single-product .page-title-inner>.flex-col.medium-text-center:not(.flex-gro
   #header.header-wc .wc-mobile-bar.has-drop{height:auto!important;min-height:42px}
   #header.header-wc .wc-mobile-bar .wc-mdrop:not([hidden]){position:static!important;box-shadow:none;max-height:60vh}
 }
+
+/* Menu thả xuống: xuống hàng riêng, rộng 100% */
+@media (max-width:849px){
+  #header.header-wc .wc-mobile-bar.has-drop{display:flex!important;flex-wrap:wrap!important;align-items:flex-start}
+  #header.header-wc .wc-mobile-bar.has-drop>.container{flex:0 0 100%;width:100%;max-width:100%;height:40px}
+  #header.header-wc .wc-mobile-bar .wc-mdrop:not([hidden]){flex:0 0 100%;width:100%;box-sizing:border-box}
+}
