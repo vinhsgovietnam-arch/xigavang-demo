@@ -25,9 +25,6 @@ document.write(`
 					<p><span>- Dân Tiến - Khoái Châu - Hưng Yên ( Cạnh Trường ĐH Sư Phạm Kỹ Thuật Hưng Yên)</span></p>
 				</div>
 				<div class="wcf-col">
-					<h4 class="wcf-title">Kết nối với chúng tôi</h4><div class="wcf-social"><a href="https://www.facebook.com/xigavang86" target="_blank" rel="noopener noreferrer nofollow" title="Facebook" aria-label="Facebook"><i class="icon-facebook"></i></a><a href="#" rel="noopener noreferrer nofollow" title="Instagram" aria-label="Instagram"><i class="icon-instagram"></i></a><a href="#" rel="noopener noreferrer nofollow" title="Pinterest" aria-label="Pinterest"><i class="icon-pinterest"></i></a><a href="#" rel="noopener noreferrer nofollow" title="LinkedIn" aria-label="LinkedIn"><i class="icon-linkedin"></i></a><a href="https://www.youtube.com/@Xigavang/videos" target="_blank" rel="noopener noreferrer nofollow" title="YouTube" aria-label="YouTube"><i class="icon-youtube"></i></a><a href="tel:0787722866" rel="noopener noreferrer nofollow" title="Gọi cho chúng tôi" aria-label="Gọi cho chúng tôi"><i class="icon-phone"></i></a></div><h4 class="wcf-title">Chứng nhận</h4><div class="wcf-certs"><img src="https://winecellar.vn/wp-content/uploads/2021/10/image-2.png" width="115" height="44" alt="Đã thông báo Bộ Công Thương" loading="lazy"><img src="https://winecellar.vn/wp-content/uploads/2021/07/certificate-3.png" width="118" height="28" alt="DMCA Protection - SSL" loading="lazy"></div>
-				</div>
-				<div class="wcf-col">
 					<h4 class="wcf-title">Về Chúng Tôi</h4><ul>
 <li><span style="color: #282828; font-size: 130%;"><a style="color: #282828;" href="ve-xi-ga-vang.html">Giới thiệu</a></span></li>
 <li><span style="color: #282828; font-size: 130%;"><a style="color: #282828;" href="chinh-sach-giao-hang.html">Giao hàng &amp; Đổi trả</a></span></li>
@@ -37,6 +34,9 @@ document.write(`
 <li><span style="font-size: 130%;"><a href="bai-viet-mau.html"><span style="color: #000000;">Tuyển Dụng</span></a></span></li>
 <li><span style="color: #282828; font-size: 130%;"><a style="color: #282828;" href="khach-hang-noi-ve-chung-toi.html">Khách Hàng Nói Về Chúng Tôi</a></span></li>
 </ul>
+					<div class="wcf-moved">
+					<h4 class="wcf-title">Kết nối với chúng tôi</h4><div class="wcf-social"><a href="https://www.facebook.com/xigavang86" target="_blank" rel="noopener noreferrer nofollow" title="Facebook" aria-label="Facebook"><i class="icon-facebook"></i></a><a href="#" rel="noopener noreferrer nofollow" title="Instagram" aria-label="Instagram"><i class="icon-instagram"></i></a><a href="#" rel="noopener noreferrer nofollow" title="Pinterest" aria-label="Pinterest"><i class="icon-pinterest"></i></a><a href="#" rel="noopener noreferrer nofollow" title="LinkedIn" aria-label="LinkedIn"><i class="icon-linkedin"></i></a><a href="https://www.youtube.com/@Xigavang/videos" target="_blank" rel="noopener noreferrer nofollow" title="YouTube" aria-label="YouTube"><i class="icon-youtube"></i></a><a href="tel:0787722866" rel="noopener noreferrer nofollow" title="Gọi cho chúng tôi" aria-label="Gọi cho chúng tôi"><i class="icon-phone"></i></a></div><h4 class="wcf-title">Chứng nhận</h4><div class="wcf-certs"><img src="https://winecellar.vn/wp-content/uploads/2021/10/image-2.png" width="115" height="44" alt="Đã thông báo Bộ Công Thương" loading="lazy"><img src="https://winecellar.vn/wp-content/uploads/2021/07/certificate-3.png" width="118" height="28" alt="DMCA Protection - SSL" loading="lazy"></div>
+					</div>
 				</div>
 				<div class="wcf-col">
 					<h4 class="wcf-title">Liên Kết Nhanh</h4><ul>
