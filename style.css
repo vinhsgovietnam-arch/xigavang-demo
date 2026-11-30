@@ -8008,3 +8008,10 @@ body.single-product .product-main .product-gallery{padding-top:16px!important}
 /* Tab Đánh giá + Video hiện cả trên máy tính; ẩn khối rỗng đẩy breadcrumb xuống */
 @media (min-width:850px){body.single-product .wc-tabnav .wc-tab-rv,body.single-product .wc-tabnav .wc-tab-vd{display:block!important}}
 body.single-product .page-title-inner>.flex-col.medium-text-center:not(.flex-grow){display:none!important}
+
+
+/* Menu thả xuống trên điện thoại: nằm trong luồng — đẩy nội dung (và thanh tab sticky) xuống, không đè */
+@media (max-width:849px){
+  #header.header-wc .wc-mobile-bar.has-drop{height:auto!important;min-height:42px}
+  #header.header-wc .wc-mobile-bar .wc-mdrop:not([hidden]){position:static!important;box-shadow:none;max-height:60vh}
+}

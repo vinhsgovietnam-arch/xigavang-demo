@@ -451,7 +451,8 @@ document.write(`
   };
   var panel=document.createElement('div'); panel.className='wc-mdrop'; panel.hidden=true; bar.appendChild(panel);
   var cur=null;
-  function close(){panel.hidden=true;cur=null;[].forEach.call(bar.querySelectorAll('[data-mdrop]'),function(a){a.classList.remove('is-on')});}
+  function reflow(){window.dispatchEvent(new Event('resize'));}
+  function close(){var was=!panel.hidden;panel.hidden=true;bar.classList.remove('has-drop');cur=null;if(was)reflow();[].forEach.call(bar.querySelectorAll('[data-mdrop]'),function(a){a.classList.remove('is-on')});}
   [].forEach.call(bar.querySelectorAll('[data-mdrop]'),function(a){
     a.addEventListener('click',function(e){
       var k=a.getAttribute('data-mdrop'); if(!data[k]||!data[k].length) return;
@@ -459,7 +460,7 @@ document.write(`
       if(cur===k){close();return;}
       close(); cur=k; a.classList.add('is-on');
       panel.innerHTML='<ul>'+data[k].map(function(i){return '<li><a href="'+i[0]+'">'+i[1]+'</a></li>';}).join('')+'</ul>';
-      panel.hidden=false;
+      panel.hidden=false;bar.classList.add('has-drop');reflow();
     });
   });
   document.addEventListener('click',function(e){ if(cur && !bar.contains(e.target)) close(); });
