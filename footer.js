@@ -182,9 +182,8 @@ Các sản phẩm không dành cho người dưới 18 tuổi và phụ nữ đa
   var YT_ID='-zs_bFqHXqs';
   function box(cls){
     var d=document.createElement('div'); d.className='wc-video '+cls;
-    /* Ảnh bìa + nút play, bấm mở video trên YouTube (tab mới). Dùng để dựng bố cục;
-       muốn nhúng phát trực tiếp khi đã lên web, thay bằng <iframe src="https://www.youtube.com/embed/'+YT_ID+'"> */
-    d.innerHTML='<a class="wc-video-frame wc-video-local" href="https://www.youtube.com/watch?v='+YT_ID+'" target="_blank" rel="noopener" aria-label="Xem video trên YouTube"><img src="https://img.youtube.com/vi/'+YT_ID+'/hqdefault.jpg" alt="Video sản phẩm"><span class="wc-video-play"></span></a>';
+    /* Mã nhúng YouTube do khách hàng cung cấp: phát trực tiếp trong khung 16:9 */
+    d.innerHTML='<div class="wc-video-frame"><iframe width="1337" height="752" src="https://www.youtube.com/embed/'+YT_ID+'" title="Gặp gỡ CHUYÊN GIA Cigar Cuba tại Cửa Hàng Xì Gà LỚN NHẤT Việt Nam - P.1 | NHATO Review" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>';
     return d;
   }
   function init(){
