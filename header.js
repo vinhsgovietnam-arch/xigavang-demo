@@ -163,8 +163,9 @@ document.write(`
 		  <i class="icon-menu"></i>
 		  		</a>
 	 </div> </li>
-							<li class="menu-item wc-mlink"><a href="danh-muc-xi-ga-cu-ba.html" class="nav-top-link">Xì gà Cuba</a></li>
-							<li class="menu-item wc-mlink"><a href="danh-muc-xi-ga-viet-nam.html" class="nav-top-link">Xì gà Việt Nam</a></li>
+							<li class="menu-item wc-mlink"><a href="danh-muc-xi-ga-cu-ba.html" class="nav-top-link" data-mdrop="cuba">Xì gà Cuba</a></li>
+							<li class="menu-item wc-mlink"><a href="danh-muc-xi-ga-viet-nam.html" class="nav-top-link" data-mdrop="vn">Xì gà Việt Nam</a></li>
+							<li class="menu-item wc-mlink"><a href="danh-muc-xi-ga-cu-ba-cohiba.html" class="nav-top-link" data-mdrop="cohiba">Xì gà Cohiba</a></li>
 						</ul>
 					</div>
 				</div>
@@ -426,4 +427,66 @@ document.write(`
   ov.addEventListener('click', function () { setOpen(false); });
   cl.addEventListener('click', function () { setOpen(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+})();
+
+
+/* Điện thoại: 3 mục Xì gà Cuba / Việt Nam / Cohiba trên thanh menu, bấm sổ xuống danh sách thương hiệu
+   (lấy từ menu máy tính; Cohiba dùng các trang Cohiba có sẵn). */
+(function(){
+  var bar=document.querySelector('.wc-mobile-bar'); if(!bar) return;
+  function fromDesktop(href){
+    var a=document.querySelector('.header-nav li.wc-mega > a[href="'+href+'"]'); if(!a) return [];
+    var seen={},out=[],all=null;
+    [].forEach.call(a.parentNode.querySelectorAll('.wc-mega-panel li a'),function(x){
+      var u=x.getAttribute('href'); if(seen[u]) return; seen[u]=1;
+      var item=[u,x.textContent.trim()];
+      if(x.parentNode.classList.contains('wc-mega-all')) all=item; else out.push(item);
+    });
+    if(all) out.push(all); return out;
+  }
+  var data={
+    cuba:fromDesktop('danh-muc-xi-ga-cu-ba.html'),
+    vn:fromDesktop('danh-muc-xi-ga-viet-nam.html'),
+    cohiba:[['danh-muc-xi-ga-cu-ba-cohiba-siglo-6.html','Cohiba Siglo 6'],['danh-muc-xi-ga-cu-ba-cohiba.html','Tất cả xì gà Cohiba']]
+  };
+  var panel=document.createElement('div'); panel.className='wc-mdrop'; panel.hidden=true; bar.appendChild(panel);
+  var cur=null;
+  function close(){panel.hidden=true;cur=null;[].forEach.call(bar.querySelectorAll('[data-mdrop]'),function(a){a.classList.remove('is-on')});}
+  [].forEach.call(bar.querySelectorAll('[data-mdrop]'),function(a){
+    a.addEventListener('click',function(e){
+      var k=a.getAttribute('data-mdrop'); if(!data[k]||!data[k].length) return;
+      e.preventDefault();
+      if(cur===k){close();return;}
+      close(); cur=k; a.classList.add('is-on');
+      panel.innerHTML='<ul>'+data[k].map(function(i){return '<li><a href="'+i[0]+'">'+i[1]+'</a></li>';}).join('')+'</ul>';
+      panel.hidden=false;
+    });
+  });
+  document.addEventListener('click',function(e){ if(cur && !bar.contains(e.target)) close(); });
+})();
+
+
+/* Ô tìm kiếm: chữ gợi ý "Tìm kiếm..." tự gõ rồi xóa, lặp lại (dừng khi khách bấm vào ô / đang gõ) */
+(function(){
+  var TXT='Tìm kiếm...';
+  var inputs=document.querySelectorAll('#masthead input.search-field, .wc-msearch input.search-field');
+  if(!inputs.length) return;
+  var still=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  [].forEach.call(inputs,function(inp){
+    var i=0,dir=1,t=null,paused=false;
+    function show(s){inp.setAttribute('placeholder',s);}
+    function tick(){
+      if(paused||inp.value){t=setTimeout(tick,400);return;}
+      var wait=dir>0?110:55;
+      i+=dir;
+      if(i>=TXT.length){i=TXT.length;dir=-1;wait=1400;}
+      else if(i<=0){i=0;dir=1;wait=450;}
+      show(TXT.slice(0,i)||'\u00a0');
+      t=setTimeout(tick,wait);
+    }
+    inp.addEventListener('focus',function(){paused=true;show('Tìm kiếm');});
+    inp.addEventListener('blur',function(){paused=false;i=0;dir=1;});
+    if(still){show('Tìm kiếm');return;}
+    show('\u00a0'); t=setTimeout(tick,500);
+  });
 })();

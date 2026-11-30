@@ -7945,3 +7945,26 @@ body.single-product .product-main .product-gallery{padding-top:16px!important}
 #footer.footer-wc .wcf-moved{margin-top:24px}
 #footer.footer-wc .wcf-company .wcf-logo{display:flex;align-items:center;justify-content:center;width:170px;height:170px;margin:0 auto 18px;padding:14px;box-sizing:border-box;background:#1f1611;border:0;border-radius:0;box-shadow:none}
 #footer.footer-wc .wcf-company .wcf-logo img{display:block;width:100%;max-width:100%;height:100%;object-fit:contain}
+
+
+/* ===== Điện thoại: thanh menu có 3 mục sổ xuống thương hiệu ===== */
+.wc-mdrop{display:none}
+@media (max-width:849px){
+  #header.header-wc .wc-mobile-bar{position:relative;overflow:visible!important}
+  #header.header-wc .wc-mobile-bar .wc-mlink{margin:0 0 0 12px}
+  #header.header-wc .wc-mobile-bar .wc-mlink>a{font-size:12px;gap:4px}
+  #header.header-wc .wc-mobile-bar .wc-mlink>a:after{content:"";display:inline-block;margin-left:5px;width:5px;height:5px;border-right:1.5px solid #c59949;border-bottom:1.5px solid #c59949;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+  #header.header-wc .wc-mobile-bar .wc-mlink>a.is-on:after{transform:rotate(-135deg) translateY(-1px)}
+  #header.header-wc .wc-mobile-bar .wc-mdrop:not([hidden]){display:block;position:absolute;left:0;right:0;top:100%;z-index:99999;background:#1f1611;border-top:1px solid rgba(197,153,73,.35);box-shadow:0 8px 16px rgba(0,0,0,.25);padding:6px 15px 10px;max-height:70vh;overflow:auto}
+  #header.header-wc .wc-mdrop ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+  #header.header-wc .wc-mdrop li{margin:0;padding:0;list-style:none}
+  #header.header-wc .wc-mdrop li a{display:block;padding:10px 0;font-size:13.5px;line-height:18px;color:#fff;border-bottom:1px solid rgba(255,255,255,.1);text-decoration:none}
+  #header.header-wc .wc-mdrop li:last-child a{color:#c59949;font-weight:700}
+}
+
+
+/* ===== Chữ gợi ý ô tìm kiếm: xám nhạt, mờ ===== */
+#header.header-wc .searchform .search-field::placeholder,
+#header.header-wc .searchform input[type=search]::placeholder,
+#header.header-wc #masthead .searchform input[type=search]::placeholder,
+#header.header-wc .wc-msearch .searchform input[type=search]::placeholder{color:#a8a8a8!important;-webkit-text-fill-color:#a8a8a8!important;opacity:.7!important}
