@@ -7993,3 +7993,13 @@ body.single-product .product-main .product-gallery{padding-top:16px!important}
 @media (max-width:359px){
   #header.header-wc .wc-mobile-bar .wc-mlink + .wc-mlink{margin-left:8px}
 }
+
+/* Menu điện thoại — khoảng cách co theo độ rộng màn hình, 3 mục luôn vừa một hàng */
+@media (max-width:849px){
+  #header.header-wc .wc-mobile-bar .header-bottom-nav>li.wc-mlink{margin-right:0}
+  #header.header-wc .wc-mobile-bar .wc-mlink>a{font-size:clamp(10px,2.75vw,11px)}
+  #header.header-wc .wc-mobile-bar .wc-mlink + .wc-mlink{margin-left:clamp(12px,6.4vw,24px)}
+}
+@media (max-width:340px){
+  #header.header-wc .wc-mobile-bar .wc-mlink + .wc-mlink{margin-left:8px}
+}
