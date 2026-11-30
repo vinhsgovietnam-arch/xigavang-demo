@@ -7982,3 +7982,14 @@ body.single-product .product-main .product-gallery{padding-top:16px!important}
   #header.header-wc .wc-mobile-bar .wc-mlink{margin-left:6px}
   #header.header-wc .wc-mobile-bar .wc-mlink>a{font-size:10.5px}
 }
+
+/* Thanh menu điện thoại: giãn "Xì gà Việt Nam" và "Xì gà Cohiba" sang trái thêm một chút (Xì gà Cuba giữ nguyên) */
+@media (max-width:849px){
+  #header.header-wc .wc-mobile-bar .wc-mlink + .wc-mlink{margin-left:16px}
+}
+@media (max-width:374px){
+  #header.header-wc .wc-mobile-bar .wc-mlink + .wc-mlink{margin-left:11px}
+}
+@media (max-width:359px){
+  #header.header-wc .wc-mobile-bar .wc-mlink + .wc-mlink{margin-left:8px}
+}
