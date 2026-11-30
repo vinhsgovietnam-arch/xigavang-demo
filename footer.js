@@ -9,6 +9,7 @@ document.write(`
 		<div class="wcf-container">
 			<div class="wcf-grid">
 				<div class="wcf-col wcf-company">
+					<a class="wcf-logo" href="index.html" aria-label="Xì Gà Vàng"><img src="xi-ga-vang-logo.webp" alt="Xì Gà Vàng" width="400" height="340"></a>
 					<p><span><strong>Công Ty TNHH Đầu Tư Phát Triển DTH</strong></span></p>
 					<p><span><strong>Xì Gà Vàng là thương hiệu trực thuộc. Chuyên phân phối các sản phẩm về Cigar, Rượu, Phụ Kiện.<br><span>- Có hỗ trợ xuất hóa đơn VAT cho công ty</span></strong></span></p>
 					<p class="wcf-head"><strong><svg class="wcf-pin" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> Văn Phòng Hà Nội</strong></p>
