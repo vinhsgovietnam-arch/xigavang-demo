@@ -322,3 +322,13 @@ Các sản phẩm không dành cho người dưới 18 tuổi và phụ nữ đa
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+
+/* Gỡ khối rỗng <div class="flex-col medium-text-center"> trong thanh tiêu đề trang (làm breadcrumb bị đẩy xuống) */
+(function(){
+  function clean(){
+    [].forEach.call(document.querySelectorAll('.page-title-inner > .flex-col.medium-text-center:not(.flex-grow)'),function(e){
+      if(!e.textContent.trim() && !e.querySelector('img,svg,a,input,button')) e.parentNode.removeChild(e);
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',clean);else clean();
+})();
